@@ -7,7 +7,7 @@ El nivel actual es el menor nivel con temas sin dominar.
 ## Nivel 0 — Fundamentos
 | ID | Tema | Estado | Aprobados | Problemas |
 |---|---|---|---|---|
-| 0.1 | Variables, tipos y operadores | pendiente | 0 | |
+| 0.1 | Variables, tipos y operadores | en curso | 1 | hora_de_salida_del_pan |
 | 0.2 | Condicionales y lógica booleana | pendiente | 0 | |
 | 0.3 | Bucles e iteración | pendiente | 0 | |
 | 0.4 | Funciones y descomposición de problemas | pendiente | 0 | |
