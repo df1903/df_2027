@@ -8,7 +8,7 @@ El nivel actual es el menor nivel con temas sin dominar.
 | ID | Tema | Estado | Aprobados | Problemas |
 |---|---|---|---|---|
 | 0.1 | Variables, tipos y operadores | dominado | 2 | hora_de_salida_del_pan, boletas_de_la_rifa |
-| 0.2 | Condicionales y lógica booleana | pendiente | 0 | |
+| 0.2 | Condicionales y lógica booleana | en curso | 1 | precio_de_la_entrada |
 | 0.3 | Bucles e iteración | pendiente | 0 | |
 | 0.4 | Funciones y descomposición de problemas | pendiente | 0 | |
 | 0.5 | Strings básicos | pendiente | 0 | |
